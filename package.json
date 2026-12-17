@@ -4,6 +4,9 @@
   "description": "",
   "main": "index.js",
   "type": "module",
+  "engines": {
+    "node": "^26.15.1"
+  },
   "scripts": {
     "dev": "npx @11ty/eleventy --serve",
     "build": "eleventy"
@@ -12,8 +15,9 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@11ty/eleventy": "^3.0.0",
-    "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.0",
-    "markdown-it-anchor": "^9.2.0"
+    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
+    "markdown-it": "^15.1.0",
+    "markdown-it-anchor": "^10.1.0"
   }
 }
